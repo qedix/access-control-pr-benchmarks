@@ -20,11 +20,11 @@ Measured across **1,477 real-world GitHub pull requests** spanning **56 OWASP se
 
 ---
 
-## Real-World Access Control & Authentication Proof (`60+` Credited Repos · `56+` Published GHSAs & CVEs)
+## Real-World Multi-Class Proof (`60+` Credited Repos · `56+` Published GHSAs & CVEs — Access Control, Auth, RCE, SQLi, SSRF & Crypto)
 
 Every entry below is a publicly patched, maintainer-credited vulnerability discovered on an unseen open-source repository (strictly post-patch & embargo-safe):
 
-| Repository | Access Control / Auth Class | Severity | Advisory Brief |
+| Repository | Security Class | Severity | Advisory Brief |
 | :--- | :--- | :---: | :--- |
 | **`useplunk/plunk`** | Multi-tenant verified sending domain takeover (mixed-case ownership bypass) | **Critical (CVSS 9.6)** | [GHSA-5572-jgph-jm78](https://qedix.qohere.ai/advisories/ghsa-5572-jgph-jm78) |
 | **`CaviraOSS/LongMemory`** | `/mcp` proxy blocklist bypass (`%2e%2e` injecting `x-api-key`) + IPv6 `::` loopback auth bypass | **Critical** | [GHSA-j5px-jgqj-qmv9](https://qedix.qohere.ai/advisories/ghsa-j5px-jgqj-qmv9) |
@@ -37,6 +37,11 @@ Every entry below is a publicly patched, maintainer-credited vulnerability disco
 | **`mikro-orm/mikro-orm`** | MongoDB operator keys in `em.upsert()` bypassing `onConflict*` write protections | **High (CVSS 7.1)** | [GHSA-qj3h-jqgv-2g94](https://qedix.qohere.ai/advisories/ghsa-qj3h-jqgv-2g94) |
 | **`platformatic/platformatic`** | Missing authorization on GraphQL subscriptions broadcasting deleted row keys cross-tenant | **Medium** | [GHSA-qm87-c3h3-vq79](https://qedix.qohere.ai/advisories/ghsa-qm87-c3h3-vq79) |
 | **`chibisafe/chibisafe`** | Delegated admin privilege escalation via missing permission-dominance checks | **Medium** | [GHSA-2h2p-g7g2-q9fm](https://qedix.qohere.ai/advisories/ghsa-2h2p-g7g2-q9fm) |
+| **`electerm/electerm`** | RCE & SFTP path traversal via widget `postMessage` origin bypass | **High** | [GHSA-27q5-52mr-9j8c](https://qedix.qohere.ai/advisories/ghsa-27q5-52mr-9j8c) |
+| **`yuzutech/kroki`** | Arbitrary JavaScript execution & local file access in diagrams.net under `SECURE` mode | **High (CVSS 7.5)** | [GHSA-f7pc-7m8x-4w8m](https://qedix.qohere.ai/advisories/ghsa-f7pc-7m8x-4w8m) |
+| **`langchain4j/langchain4j`** | `OracleDocumentLoader` SQL injection, cross-origin MCP redirect header leak & JSONPath injection | **Medium (4 GHSAs)** | [GHSA-g9px-85h7-m7f6](https://qedix.qohere.ai/advisories/ghsa-g9px-85h7-m7f6) |
+| **`epicweb-dev/epic-stack`** | Server-Side Request Forgery (SSRF) & unbounded fetch via client-supplied `imageUrl` | **High** | [GHSA-hccv-j7vm-gx5w](https://qedix.qohere.ai/advisories/ghsa-hccv-j7vm-gx5w) |
+| **`debridmediamanager/debrid-media-manager`** | Cross-tenant name hijack & wildcard TLS private key disclosure | **High** | [GHSA-fw83-c38v-68jp](https://qedix.qohere.ai/advisories/ghsa-fw83-c38v-68jp) |
 | **`atinux/nuxt-auth-utils`** | OAuth & WebAuthn authentication bypasses (2 Critical + 1 High) | **Critical (×2)** | [Release v0.6.4](https://github.com/atinux/nuxt-auth-utils/releases/tag/v0.6.4) |
 
 ---
@@ -47,6 +52,9 @@ Every entry below is a publicly patched, maintainer-credited vulnerability disco
 - **[Authentication, OAuth & MCP Proxy Bypasses in Modern Pull Requests](https://qedix.qohere.ai/guides/authentication-oauth-mcp-proxy-bypasses-pull-requests)**
 - **[Preventing Broken Access Control & IDOR in TypeScript PRs](https://qedix.qohere.ai/guides/broken-access-control-idor-typescript)**
 - **[Production-Readiness Security Checks for Pull Requests](https://qedix.qohere.ai/guides/production-readiness-security-checks-pull-requests)**
+- **[Injection Security Guide (SQLi, NoSQLi, CMDi, XSS & SSTI)](https://qedix.qohere.ai/guides/injection-security-typescript-nodejs)**
+- **[SSRF, Path Traversal & TOCTOU Race Conditions Guide](https://qedix.qohere.ai/guides/ssrf-race-conditions-toctou-typescript)**
+- **[Cryptography, TLS & Secrets Guide](https://qedix.qohere.ai/guides/cryptography-tls-secrets-typescript)**
 - **[GitHub App Permissions & Security Model](https://qedix.qohere.ai/docs/permissions)**
 
 ---
