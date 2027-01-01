@@ -61,6 +61,12 @@ Every entry below is a publicly patched, maintainer-credited vulnerability disco
 - **[Cryptography, TLS & Secrets Guide](https://qedix.qohere.ai/guides/cryptography-tls-secrets-typescript)**
 - **[Catch Production Security Issues in GitHub PRs](https://qedix.qohere.ai/guides/production-security-issues-pull-requests)**
 - **[Qedix vs. Pattern SAST & AI PR Reviewers (1,477 PR Benchmark)](https://qedix.qohere.ai/guides/qedix-vs-traditional-sast-and-ai-reviewers)**
+- **[Low False Positive PR Security Scanner (0.77% Clean-PR FP Rate)](https://qedix.qohere.ai/guides/low-false-positive-pr-security-scanner)**
+- **[AI-Generated Code & Coding-Agent PR Security Checks](https://qedix.qohere.ai/guides/ai-generated-code-pr-security-checks)**
+- **[Private PR Security Scanning for Public GitHub Repos](https://qedix.qohere.ai/guides/private-security-scanning-public-github-repos)**
+- **[Next.js App Router, Server Actions & Prisma PR Security](https://qedix.qohere.ai/guides/nextjs-server-actions-prisma-pr-security)**
+- **[C# / .NET, ASP.NET Core & SignalR PR Security Checks](https://qedix.qohere.ai/guides/csharp-dotnet-aspnet-signalr-pr-security)**
+- **[PHP, Rust & Elixir Pull Request Security Checks](https://qedix.qohere.ai/guides/php-rust-elixir-pull-request-security)**
 - **[GitHub App Permissions & Security Model](https://qedix.qohere.ai/docs/permissions)**
 
 ---
