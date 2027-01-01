@@ -1,5 +1,7 @@
 # Access Control & Authentication Pull Request Security Benchmarks
 
+[![Secured by Qedix](https://qedix.qohere.ai/badge.svg)](https://qedix.qohere.ai/benchmarks)
+
 Public evaluation summary and real-world open-source disclosure index from **[Qedix by Qohere](https://qedix.qohere.ai/benchmarks)** — measuring precision, clean-PR false positive rate, and real-world CVE recall on **Broken Access Control (OWASP A01)**, **Authentication (OWASP A07)**, **Multi-Tenant Isolation**, and **MCP Server Security**.
 
 > **Canonical Benchmark Report:** [https://qedix.qohere.ai/benchmarks](https://qedix.qohere.ai/benchmarks)  
@@ -20,7 +22,7 @@ Measured across **1,477 real-world GitHub pull requests** spanning **56 OWASP se
 
 ---
 
-## Real-World Multi-Class Proof (`60+` Credited Repos · `56+` Published GHSAs & CVEs — Access Control, Auth, RCE, SQLi, SSRF & Crypto)
+## Real-World Multi-Class Proof (`63+` Credited Repos · `58` Published GHSAs & CVEs — Access Control, Auth, RCE, SQLi, SSRF & Crypto)
 
 Every entry below is a publicly patched, maintainer-credited vulnerability discovered on an unseen open-source repository (strictly post-patch & embargo-safe):
 
@@ -30,6 +32,7 @@ Every entry below is a publicly patched, maintainer-credited vulnerability disco
 | **`CaviraOSS/LongMemory`** | `/mcp` proxy blocklist bypass (`%2e%2e` injecting `x-api-key`) + IPv6 `::` loopback auth bypass | **Critical** | [GHSA-j5px-jgqj-qmv9](https://qedix.qohere.ai/advisories/ghsa-j5px-jgqj-qmv9) |
 | **`spring-projects/spring-ai`** | Cross-tenant RAG vector store metadata filter isolation bypass | **Official CVE** | [CVE-2026-123888](https://qedix.qohere.ai/advisories/cve-2026-123888) |
 | **`ash-project/ash`** | Field-policy authorization bypasses across atomic updates, bulk actions & struct loading | **3 Official CVEs** | [CVE-2026-155842](https://qedix.qohere.ai/advisories/cve-2026-155842) · [CVE-2026-140865](https://qedix.qohere.ai/advisories/cve-2026-140865) · [CVE-2026-154312](https://qedix.qohere.ai/advisories/cve-2026-154312) |
+| **`abpframework/abp`** | SignalR hub methods executing with stale dynamic claims after role removal | **Medium (CVSS 4.2)** | [GHSA-9q4v-wm7w-9vhj](https://qedix.qohere.ai/advisories/ghsa-9q4v-wm7w-9vhj) |
 | **`feathersjs/feathers`** | Arbitrary record disclosure via `get(null, query)` in `@feathersjs/knex` | **High** | [GHSA-77c3-x627-mx27](https://qedix.qohere.ai/advisories/ghsa-77c3-x627-mx27) |
 | **`onury/accesscontrol`** | RBAC deny-rule & ownership check bypasses in an access-control library | **High (×2)** | [GHSA-q53h-g3h3-fxx9](https://qedix.qohere.ai/advisories/ghsa-q53h-g3h3-fxx9) · [GHSA-w8mq-h2gf-p7g4](https://qedix.qohere.ai/advisories/ghsa-w8mq-h2gf-p7g4) |
 | **`CherryHQ/cherry-studio-app`** | Cross-origin MCP header credential exfiltration via `mcp_update_server` | **High** | [GHSA-7h6v-qccr-fq5g](https://qedix.qohere.ai/advisories/ghsa-7h6v-qccr-fq5g) |
@@ -42,6 +45,7 @@ Every entry below is a publicly patched, maintainer-credited vulnerability disco
 | **`langchain4j/langchain4j`** | `OracleDocumentLoader` SQL injection, cross-origin MCP redirect header leak & JSONPath injection | **Medium (4 GHSAs)** | [GHSA-g9px-85h7-m7f6](https://qedix.qohere.ai/advisories/ghsa-g9px-85h7-m7f6) |
 | **`epicweb-dev/epic-stack`** | Server-Side Request Forgery (SSRF) & unbounded fetch via client-supplied `imageUrl` | **High** | [GHSA-hccv-j7vm-gx5w](https://qedix.qohere.ai/advisories/ghsa-hccv-j7vm-gx5w) |
 | **`debridmediamanager/debrid-media-manager`** | Cross-tenant name hijack & wildcard TLS private key disclosure | **High** | [GHSA-fw83-c38v-68jp](https://qedix.qohere.ai/advisories/ghsa-fw83-c38v-68jp) |
+| **`invoicerr-app/invoicerr`** | SSRF via unvalidated Portuguese AT (`pt-at`) reporting channel URL & custom CA | **Medium (CVSS 6.4)** | [GHSA-p59p-vm8p-c367](https://qedix.qohere.ai/advisories/ghsa-p59p-vm8p-c367) |
 | **`atinux/nuxt-auth-utils`** | OAuth & WebAuthn authentication bypasses (2 Critical + 1 High) | **Critical (×2)** | [Release v0.6.4](https://github.com/atinux/nuxt-auth-utils/releases/tag/v0.6.4) |
 
 ---
@@ -55,6 +59,8 @@ Every entry below is a publicly patched, maintainer-credited vulnerability disco
 - **[Injection Security Guide (SQLi, NoSQLi, CMDi, XSS & SSTI)](https://qedix.qohere.ai/guides/injection-security-typescript-nodejs)**
 - **[SSRF, Path Traversal & TOCTOU Race Conditions Guide](https://qedix.qohere.ai/guides/ssrf-race-conditions-toctou-typescript)**
 - **[Cryptography, TLS & Secrets Guide](https://qedix.qohere.ai/guides/cryptography-tls-secrets-typescript)**
+- **[Catch Production Security Issues in GitHub PRs](https://qedix.qohere.ai/guides/production-security-issues-pull-requests)**
+- **[Qedix vs. Pattern SAST & AI PR Reviewers (1,477 PR Benchmark)](https://qedix.qohere.ai/guides/qedix-vs-traditional-sast-and-ai-reviewers)**
 - **[GitHub App Permissions & Security Model](https://qedix.qohere.ai/docs/permissions)**
 
 ---
